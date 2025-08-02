@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom eco theme colors */
+:root {
+  --eco-green: #28a745;
+  --eco-dark-green: #1e7e34;
+  --eco-light-green: #d4edda;
+  --eco-text: #2c3e50;
+  --eco-light: #f8f9fa;
+}
+
+/* Custom button styles */
+.btn-eco {
+  background-color: var(--eco-green);
+  border-color: var(--eco-green);
+  color: white;
+}
+
+.btn-eco:hover {
+  background-color: var(--eco-dark-green);
+  border-color: var(--eco-dark-green);
+  color: white;
+}
+
+/* Card hover effects */
+.product-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar styling */
+.navbar-brand {
+  font-weight: bold;
+  color: var(--eco-green) !important;
+}
+
+/* Footer styling */
+.footer {
+  background-color: var(--eco-dark-green);
+  color: white;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+/* Loading spinner */
+.spinner-border-eco {
+  color: var(--eco-green);
+}
+
+/* Alert styling */
+.alert-eco {
+  background-color: var(--eco-light-green);
+  border-color: var(--eco-green);
+  color: var(--eco-dark-green);
+}
+
+/* Form styling */
+.form-control:focus {
+  border-color: var(--eco-green);
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* Badge styling */
+.badge-eco {
+  background-color: var(--eco-green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+} 
